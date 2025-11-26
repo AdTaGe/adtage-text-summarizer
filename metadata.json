@@ -1,0 +1,5 @@
+{
+  "name": "AdTaGe Text Summarizer",
+  "description": "A client-side extractive text summarization tool that processes text locally without external APIs.",
+  "requestFramePermissions": []
+}
